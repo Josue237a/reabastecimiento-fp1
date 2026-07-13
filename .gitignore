@@ -1,4 +1,3 @@
-# Dependencias de Node (solo se usaron para generar el informe .docx)
 node_modules/
 package-lock.json
 package.json
