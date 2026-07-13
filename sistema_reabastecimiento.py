@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 # =============================================================================
 #  TRABAJO FINAL - 1FIS0274 FUNDAMENTOS DE PROGRAMACION 1
 #  Proyecto : Sistema de Alerta de Reabastecimiento y Quiebre de Stock
